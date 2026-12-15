@@ -4,7 +4,7 @@
 
 Ervaldo Jorge dos Santos (N.º 74273)
 Mestrado em Gestão Sustentável de Espaços Rurais
-Faculdade de Ciências e Tecnologia, Universidade do Algarve, 2025/2026
+Faculdade de Ciências e Tecnologia, Universidade do Algarve, 2026
 Orientação: Prof. Dr. Luís Miguel de Amorim Ferreira Fernandes Nunes
 
 ---
